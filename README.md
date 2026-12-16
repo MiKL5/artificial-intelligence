@@ -1,43 +1,34 @@
-<h1 align="center"><b>L'intelligence artificielle</b> <a href="https://github.com/mikl5/"><img src="assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a></h1>
+# **L'intelligence artificielle**<a href="https://github.com/mikl5/"><img src="assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a></h1>
+
+> **Comment les machines apprennent, raisonnent et décident ?**  
+> Hub de mes travaux en IA : du machine learning à l'IA hybride neuro-symbolique, avec une exigence de conformité (RGPD, AI Act).
 
 <div align="center">
-    <h3>L'intelligence artificielle (IA) désigne l'ensemble des techniques computationnelles permettant à des systèmes d'accomplir des tâches nécessitant  l'intelligence humaine (la perception, le raisonnement, l'apprentissage, la prise de décision ou le traitement du langage naturel).<br>Ces systèmes utilisent des algorithmes et des données pour produire des comportements adaptatifs, que ce soit par programmation explicite (IA symbolique) ou par apprentissage statistique (IA connexionniste).</h3><h3>L'IA ne cherche pas à imiter les processus cognitifs humains, mais à atteindre des objectifs intelligents par des moyens computationnels, potentiellement différents de ceux du cerveau humain.</h3><br><br>
-    <a href="docs"><img src="assets/images/ai.png" alt="Intelligence artificielle"></a>
-    <br>
-    <br>
 
 ## **Projets**
-</div>
 
-<!-- <a href="docs"><img align="center" src="https://github.com/MiKL5/Python/raw/master/assets/Python-logo-notext.svg" alt="Python" height="20px"> Chatbot basé sur l’IA générative</a> -->
+Projet | Description | Stack
+---|---|---
+[Linceul-Audit](https://github.com/MiKL5/linceul-audit) <kbd>wip</kbd> | Détection de fraude financière neuro-symbolique | Java 25, Python 3.13, ONNX, PostgreSQL, pgvector
+[Audit RGPD d'une IA](https://github.com/MiKL5/gdpr-ai-compliance-audit-housing-ml) | Prédiction conforme aux normes européennes | Python, Streamlit, scikit-learn
 
-> ### IA hybride <!--ensembliste à explicabilité intégrée et post-hoc-->
-> [Linceul audit](https://github.com/MiKL5/linceul-audit) <kbd><i>Work in progress</i></kbd>
-> ### **Le Machine Learning**
-> [Les projets](https://github.com/MiKL5/machine-learning-projects/)
-> ### **La Data Science**
-> [Les projets](https://github.com/MiKL5/DataScience/blob/master/Anaconda)
-<!-- > ### Chatbot
-> []() -->
+## 🔗 Sujets connexes
+[Data engineering](https://github.com/MiKL5/data-engineering) &nbsp; · &nbsp; [Machine Learning](https://github.com/MiKL5/machine-learning-projects/) &nbsp; · &nbsp; [Data Science](https://github.com/MiKL5/DS)
 
-<div align="center">
+</div><br><details><summary><b>📖 Cadre conceptuel : qu'est-ce que l'IA ?</b></summary>
 
-<!-- ## [**Documentation**](docs) -->
+<br>
 
-## 🔗 Sous domaines</div>
-🤖🧠 [Machine Learning](https://github.com/MiKL5/machine-learning-projects/)  
-🗣️ [Natural Language Processing (NLP) – Traitement du langage naturel](docs/other/nlp)  
-<!-- 👁️ [Computer Vision – Vision par ordinateur]()   -->
-<!-- 🤝 [Multi-Agent Systems – Systèmes multi-agents]()   -->
-🎮 [Reinforcement Learning – Apprentissage par renforcement](docs/reinforcementLearning)  
-<!-- 🧩 [Knowledge Representation – Représentation des connaissances]()   -->
-🧠📶 [Artificial Intelligence Of Things (AIOT)](docs/subdomains/aiot)  
+Un **système d'IA** est un système automatisé qui, avec un degré variable d'autonomie, qui **infère** à partir de données reçues des sorties (prédictions, contenus, recommandations, décisions) capables d'influencer son environnement.
 
-<h2 align="center">🔗 Disciplines connexes</h2>
+Trois grandes approches coexistent :
 
-📊 [Business Intelligence](https://github.com/MiKL5/business-intelligence/)  
-🧠 [Data Science](https://github.com/MiKL5/data-science-projects/)  
-📶 [Internet Of Things (IOT)](docs/other/iot)  
-<!-- 🤖 [Robotique](https://github.com/MiKL5/robotics)   -->
+Approche | Principe | Force | Limite
+---|---|---|---
+**Symbolique** | Règles et connaissances explicites | Explicable, auditable | Rigide, coûteuse à maintenir
+**Connexionniste** | Apprentissage statistique sur données | Performante sur données complexes | Opaque, dépendante des données
+**Hybride (neuro-symbolique)** | Combine les deux | Performance et explicabilité | Intégration complexe
 
-<!-- 🔍 [En savoir +](docs/basics/relatedFields)   -->
+L'IA se juge à ses **résultats**, non à sa ressemblance avec le cerveau. Certaines architectures s'inspirent de la cognition (réseaux de neurones), sans la reproduire.
+
+</details>
