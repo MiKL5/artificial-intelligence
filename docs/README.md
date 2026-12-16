@@ -158,9 +158,12 @@
 [L'algorithme du Gradient Stochastique](artificialNeuralNetwork/stochasticGradientAlgorithm)  
 [La rétropropagation](artificialNeuralNetwork/Retropropagation)
 
-### **🛠️ Algorithmes d'apprentissage non supervisés**
+### **🛠️ Algorithmes d'apprentissage supervisés**
 
 [L'algorithme des KNN](algo/unsupervisedLearningAlgorithms/knn)  
+
+### **🛠️ Algorithmes d'apprentissage non supervisés**
+
 [L'algorithme de clustering](algo/unsupervisedLearningAlgorithms/clustering)  
 [Introduction aux dictionnaires](algo/introDl)  
 [La différence entre le dictionary lerning et l'online dictionary learning](algo/dlVsOdl)
@@ -198,6 +201,37 @@
 
 <!-- [Algorithme de parcours versus algorithme de recherche](algo/pathVsSearch) -->
 
+<!-- ## **💬 Traitement automatique du langage naturel (NLP)**
+
+### **📐 Fondamentaux**
+
+[Qu'est-ce que le NLP ?](nlp/definition)   -->
+<!-- [La tokenisation](nlp/tokenization)   -->
+<!-- [Les mots vides (stop words)](nlp/stopWords)   -->
+<!-- [Le lemme](nlp/lemma)   -->
+<!-- [La racinisation (stemming)](nlp/stemming)   -->
+<!-- [La lemmatisation](nlp/lemmatization)   -->
+<!-- [La racinisation vs la lemmatisation](nlp/stemmingVsLemmatization)   -->
+<!-- [spaCy : le pipeline de traitement linguistique](nlp/tools/spacy) -->
+<!-- [L'apport du multilinguisme à la compréhension des nuances](nlp/sentimentAnalysis/multilingualism) -->
+
+<!-- ### **❤️ Analyse de sentiments**
+
+[Définition](nlp/sentimentAnalysis)   -->
+<!-- [Polarité, subjectivité et émotion](nlp/sentimentAnalysis/dimensions)   -->
+<!-- [Les niveaux d'analyse : document, phrase, aspect](nlp/sentimentAnalysis/levels)   -->
+<!-- [L'analyse lexicale de sentiments](nlp/sentimentAnalysis/lexical)   -->
+<!-- [Les 4 piliers de l'analyse lexicale : déterminisme, zero-shot, boîte blanche, complexité O(N)](nlp/sentimentAnalysis/fourPillars)   -->
+<!-- [FEEL : le lexique français des sentiments et des émotions](nlp/tools/feel)   -->
+<!-- [VADER : l'analyse par règles des textes anglais issus des réseaux sociaux](nlp/tools/vader)   -->
+<!-- [TextBlob et son extension française `textblob-fr`](nlp/tools/textblob)   -->
+<!-- [La négation, les intensificateurs et l'ironie](nlp/sentimentAnalysis/contextualChallenges)   -->
+<!-- [L'approche lexicale vs l'approche par apprentissage](nlp/sentimentAnalysis/lexicalVsLearning)   -->
+<!-- [Les transformers appliqués aux sentiments (CamemBERT)](nlp/sentimentAnalysis/transformers)   -->
+<!-- [L'évaluation : précision, rappel, F1-score, matrice de confusion](nlp/sentimentAnalysis/evaluation) -->
+<!-- [BERT : la compréhension contextuelle bidirectionnelle](nlp/sentimentAnalysis/bert)   -->
+<!-- [CamemBERT : un modèle de la famille BERT pour le français](nlp/sentimentAnalysis/camembert) -->
+
 ## **🎨 IA générative**
 
 [Fonctionnement d'une IA générative conversationnelle](basics/howConversationalGenerativeAiWorks)  
@@ -206,7 +240,7 @@
 [Le token](generativeAi/token)  
 [La fenêtre contextuelle](generativeAi/contextWindow)  
 [Le fine-tuning](generativeAi/fineTuning)
-[Confabulation (hallucination)](generativeAI/confabulation)
+[Confabulation (hallucination)](generativeAi/confabulation)
 <!-- ___ -->
 
 <!-- <div align="center"><a href="#️-bases-de-données-vectorielles"><img src="../assets/images/vectordb.webp"height="256"></a></div> -->
@@ -214,25 +248,24 @@
 ## **🧬 Bases de données vectorielles**
 ### **📐 Principes**
 [Qu'est-ce qu'une base de données vectorielle ?](vectorDB/def)  
-<!-- [Vecteurs, embeddings et dimensionnalité](vectorDatabase/embeddings)   -->
-<!-- [Métriques de similarité](vectorDatabase/metrics)   -->
-<!-- [Recherche exacte vs recherche approchée](vectorDatabase/exactVsAnn) -->
+[Vecteurs, embeddings et dimensionnalité](vectorDB/embeddings)  
+<!-- [Métriques de similarité](vectorDB/metrics)   -->
+<!-- [Recherche exacte vs recherche approchée](vectorDB/exactVsAnn) -->
 <!-- ### **🗂️ Indexation**
-[Index Flat](vectorDatabase/index/flat)   -->
-<!-- [IVF](vectorDatabase/index/ivf)   -->
-<!-- [Quantification (SQ, PQ, binaire)](vectorDatabase/index/quantization)   -->
-<!-- [HNSW](vectorDatabase/index/hnsw)   -->
-<!-- [DiskANN et index sur disque](vectorDatabase/index/diskann)   -->
-<!-- [LSH](vectorDatabase/index/lsh) -->
+[Index Flat](vectorDB/index/flat)   -->
+<!-- [IVF](vectorDB/index/ivf)   -->
+<!-- [Quantification (SQ, PQ, binaire)](vectorDB/index/quantization)   -->
+<!-- [HNSW](vectorDB/index/hnsw)   -->
+<!-- [DiskANN et index sur disque](vectorDB/index/diskann)   -->
+<!-- [LSH](vectorDB/index/lsh) -->
 <!-- ### **🏗️ Architecture et usages**
-[Architecture d'un SGBD vectoriel](vectorDatabase/architecture)   -->
-<!-- [Filtrage par métadonnées](vectorDatabase/filtering)   -->
-<!-- [Recherche hybride et reranking](vectorDatabase/hybridSearch)   -->
+[Architecture d'un SGBD vectoriel](vectorDB/architecture)   -->
+<!-- [Filtrage par métadonnées](vectorDB/filtering)   -->
+<!-- [Recherche hybride et reranking](vectorDB/hybridSearch)   -->
 <!-- [Le RAG](generativeAi/rag)   -->
-<!-- [Écosystème et choix technologique](vectorDatabase/ecosystem)   -->
-<!-- [Exploitation : mise à jour, coût, montée en charge](vectorDatabase/operations)   -->
-<!-- [Évaluation : rappel, latence, mémoire](vectorDatabase/evaluation) -->
-
+<!-- [Écosystème et choix technologique](vectorDB/ecosystem)   -->
+<!-- [Exploitation : mise à jour, coût, montée en charge](vectorDB/operations)   -->
+<!-- [Évaluation : rappel, latence, mémoire](vectorDB/evaluation) -->
 
 ## **⚖️ Éthique et responsabilité**
 
@@ -292,7 +325,7 @@ ___
 ⚖️ [La différence entre la gérance des données et la business intelligence](other/DSvsBI)  
 📊 [La business Intelligence](other/bi)  
 🧩 [Taxonomie de la business Intelligence](https://github.com/MiKL5/Business_Intelligence/tree/master/docs/taxonomy)  
-🧠 [Qu'est-ce qu'une base de données vectorielle ?](other/vectorDatabase)  
+🧠 [Qu'est-ce qu'une base de données vectorielle ?](other/vectorDB)  
 🌐 [Le Big Data](other/bigData)  
 ✍️ [Le prompt engineering](other/promptEngineering)  
 🤖 [Qu'est-ce qu'un robot](https://github.com/MiKL5/robotics)  
