@@ -12,9 +12,6 @@ Projet | Description | Stack
 [Linceul-Audit](https://github.com/MiKL5/linceul-audit) <kbd>wip</kbd> | Détection de fraude financière neuro-symbolique | Java 25, Python 3.13, ONNX, PostgreSQL, pgvector
 [Audit RGPD d'une IA](https://github.com/MiKL5/gdpr-ai-compliance-audit-housing-ml) | Prédiction conforme aux normes européennes | Python, Streamlit, scikit-learn
 
-## 🔗 Sujets connexes
-[Data engineering](https://github.com/MiKL5/data-engineering) &nbsp; · &nbsp; [Machine Learning](https://github.com/MiKL5/machine-learning-projects/) &nbsp; · &nbsp; [Data Science](https://github.com/MiKL5/DS)
-
 </div><br><details><summary><b>📖 Cadre conceptuel : qu'est-ce que l'IA ?</b></summary><br>
 
 Un **système d'IA** est un système automatisé qui, avec un degré variable d'autonomie, qui **infère** à partir de données reçues des sorties (prédictions, contenus, recommandations, décisions) capables d'influencer son environnement.
@@ -32,3 +29,6 @@ Approche | Principe | Force | Limite
 _Un système d'IA s'évalue sur ses **performances, sa fiabilité et sa conformité**.<br>Pas sur une analogie avec le cerveau humain.<br>Certaines architectures s'inspirent de mécanismes cognitifs (comme les réseaux de neurones), sans les reproduire._
 
 <br><a href="docs"><img src="assets/images/banner.webp" alt="L'intelligence artificielle" width="60%"></a>
+
+## 🔗 Sujets connexes
+[Data engineering](https://github.com/MiKL5/data-engineering) &nbsp; · &nbsp; [Machine Learning](https://github.com/MiKL5/machine-learning-projects/) &nbsp; · &nbsp; [Data Science](https://github.com/MiKL5/DS)
