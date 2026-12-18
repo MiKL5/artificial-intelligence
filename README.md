@@ -31,4 +31,4 @@ Approche | Principe | Force | Limite
 
 _Un système d'IA s'évalue sur ses **performances, sa fiabilité et sa conformité**.<br>Pas sur une analogie avec le cerveau humain.<br>Certaines architectures s'inspirent de mécanismes cognitifs (comme les réseaux de neurones), sans les reproduire._
 
-<br><a href="#"><img src="assets/images/banner.webp" alt="L'intelligence artificielle" width="60%"></a>
+<br><a href="docs"><img src="assets/images/banner.webp" alt="L'intelligence artificielle" width="60%"></a>
