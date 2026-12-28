@@ -418,5 +418,11 @@ projects/.DS_Store
 .DS_Store
 docs/old.md
 assets/images/4doc/defineCnn.png
-projects/
+projects/ML
+projects/practice1
+projects/TCA
 old/
+env/environment.yml
+labs/self_driving_car/__pycache__/ai.cpython-313.pyc
+*.pth
+labs/self_driving_car/map_commented.py
