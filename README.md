@@ -10,9 +10,10 @@ Titre | Description | Stack
 ---|---|---
 [Linceul-Audit](https://github.com/MiKL5/linceul-audit) <kbd>wip</kbd> | Détection de fraude financière neuro-symbolique | Java 25, Python 3.13, ONNX, PostgreSQL, pgvector
 [Audit RGPD d'une IA](https://github.com/MiKL5/gdpr-ai-compliance-audit-housing-ml) | Prédiction conforme aux normes européennes | Python, Streamlit, scikit-learn
-## **Labs**
+## **Travaux pratiques**
 Titre | Description | Stack
 ---|---|---
+[ALMA](labs/alma/) | **A**gent **L**ocal **M**inimaliste et **A**uditable : boucle d'appel d'outils observable (`--trace`), calculatrice AST sécurisée et mini-RAG sur `docs/` | Python 3.13 (stdlib)
 [Véhicule autonome](labs/self_driving_car/) | Agent Deep Q-Learning avec Experience Replay, réseau cible et simulation Kivy | Python 3.13, PyTorch, Kivy, NumPy, Matplotlib
 
 </div><br><details><summary><b>📖 Cadre conceptuel : qu'est-ce que l'IA ?</b></summary><br>
@@ -27,7 +28,7 @@ Approche | Principe | Force | Limite
 **Connexionniste** | Apprentissage statistique sur données | Performante sur données complexes | Opaque, dépendante des données
 **Hybride (neuro-symbolique)** | Combine les deux | Performance et explicabilité | Intégration complexe
 
-</details><div style="text-align: center;"><br><br>
+</details><div align="center"><br><br>
 
 _Un système d'IA s'évalue sur ses **performances, sa fiabilité et sa conformité**.<br>Pas sur une analogie avec le cerveau humain.<br>Certaines architectures s'inspirent de mécanismes cognitifs (comme les réseaux de neurones), sans les reproduire._
 
