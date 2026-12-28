@@ -8,13 +8,13 @@
 ## **Projets**
 Titre | Description | Stack
 ---|---|---
-[Linceul-Audit](https://github.com/MiKL5/linceul-audit) <kbd>wip</kbd> | Détection de fraude financière neuro-symbolique | Java 25, Python 3.13, ONNX, PostgreSQL, pgvector
+[Linceul-Audit](https://github.com/MiKL5/linceul-audit) <kbd><small><small>wip</small></small></kbd> | Détection de fraude financière neuro-symbolique | Java 25, Python 3.13, ONNX, PostgreSQL, pgvector
 [Audit RGPD d'une IA](https://github.com/MiKL5/gdpr-ai-compliance-audit-housing-ml) | Prédiction conforme aux normes européennes | Python, Streamlit, scikit-learn
 ## **Travaux pratiques**
 Titre | Description | Stack
 ---|---|---
-[ALMA](labs/alma/) | **A**gent **L**ocal **M**inimaliste et **A**uditable : boucle d'appel d'outils observable (`--trace`), calculatrice AST sécurisée et mini-RAG sur `docs/` | Python 3.13 (stdlib)
-[Véhicule autonome](labs/self_driving_car/) | Agent Deep Q-Learning avec Experience Replay, réseau cible et simulation Kivy | Python 3.13, PyTorch, Kivy, NumPy, Matplotlib
+[Véhicule autonome](labs/self_driving_car/) | Agent Deep Q-Learning avec Experience Replay, réseau cible et simulation Kivy | Python 3.13, PyTorch, Kivy, NumPy, Matplotlib²
+[ALMA](labs/alma/) | **A**gent **L**ocal **M**inimaliste et **A**uditable : boucle d'appel d'outils observable (`--trace`), calculatrice AST sécurisée et mini-RAG | Python 3.13 (stdlib)
 
 </div><br><details><summary><b>📖 Cadre conceptuel : qu'est-ce que l'IA ?</b></summary><br>
 

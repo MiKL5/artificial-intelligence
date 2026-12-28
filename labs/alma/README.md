@@ -15,7 +15,7 @@ L'objectif pédagogique est de décortiquer le cœur mécanique d'un agent IA �
 
 > Le fonctionnement hors ligne évite tout transfert de données vers un tiers, mais ne vaut pas, à lui seul, conformité au RGPD : celle-ci dépend de la finalité, de la base légale et des données effectivement traitées.
 
-**Sommaire** : [Démarrage rapide](#démarrage-rapide) · [Fonctionnement](#fonctionnement) · [Installer](#installer) · [Utiliser](#utiliser) · [Tester](#tester) · [Limites connues](#limites-connues-et-pistes-dévolution)
+**Sommaire** : [Démarrage rapide](#démarrage-rapide) · [Fonctionnement](#fonctionnement) · [Installer](#installer) · [Utiliser](#utiliser) · [Tester](#tester) · [Limites connues](#limites-connues)
 
 ## Démarrage rapide
 ```bash
