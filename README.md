@@ -1,4 +1,4 @@
-# **L'intelligence artificielle**<a href="https://github.com/mikl5/"><img src="assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64"></a></h1>
+# **L'intelligence artificielle**<a href="https://github.com/mikl5/"><img src="assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64"></a>
 
 > **Comment les machines apprennent, raisonnent et décident ?**  
 > Hub de mes travaux en IA : du machine learning à l'IA hybride neuro-symbolique, avec une exigence de conformité (RGPD, AI Act).
@@ -6,15 +6,18 @@
 <div align="center">
 
 ## **Projets**
-
-Projet | Description | Stack
+Titre | Description | Stack
 ---|---|---
 [Linceul-Audit](https://github.com/MiKL5/linceul-audit) <kbd>wip</kbd> | Détection de fraude financière neuro-symbolique | Java 25, Python 3.13, ONNX, PostgreSQL, pgvector
 [Audit RGPD d'une IA](https://github.com/MiKL5/gdpr-ai-compliance-audit-housing-ml) | Prédiction conforme aux normes européennes | Python, Streamlit, scikit-learn
+## **Labs**
+Titre | Description | Stack
+---|---|---
+[Véhicule autonome](labs/self_driving_car/) | Agent Deep Q-Learning avec Experience Replay, réseau cible et simulation Kivy | Python 3.13, PyTorch, Kivy, NumPy, Matplotlib
 
 </div><br><details><summary><b>📖 Cadre conceptuel : qu'est-ce que l'IA ?</b></summary><br>
 
-Un **système d'IA** est un système automatisé qui, avec un degré variable d'autonomie, qui **infère** à partir de données reçues des sorties (prédictions, contenus, recommandations, décisions) capables d'influencer son environnement.
+Un **système d'IA** est un système automatisé qui, avec un degré variable d'autonomie, **infère** à partir de données reçues des sorties (prédictions, contenus, recommandations, décisions) capables d'influencer son environnement.
 
 Trois grandes approches coexistent :
 
@@ -24,7 +27,7 @@ Approche | Principe | Force | Limite
 **Connexionniste** | Apprentissage statistique sur données | Performante sur données complexes | Opaque, dépendante des données
 **Hybride (neuro-symbolique)** | Combine les deux | Performance et explicabilité | Intégration complexe
 
-</details><div align="center"><br><br>
+</details><div style="text-align: center;"><br><br>
 
 _Un système d'IA s'évalue sur ses **performances, sa fiabilité et sa conformité**.<br>Pas sur une analogie avec le cerveau humain.<br>Certaines architectures s'inspirent de mécanismes cognitifs (comme les réseaux de neurones), sans les reproduire._
 
