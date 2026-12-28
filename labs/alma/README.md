@@ -332,8 +332,7 @@ Imports soulignés en rouge dans PyCharm | `labs/alma` non marqué comme dossier
 
 </details>
 
-## Limites connues et pistes d'évolution
+## Limites connues
 * **Modèle déterministe.** `FakeLLM` repose sur des règles explicites et n'enchaîne pas spontanément plusieurs outils sur une même requête ; il sert de doublure testable avant de brancher un vrai LLM.
 * **Heuristique arithmétique.** Une date isolée au format `2026-12-28` contient des `-` entre des chiffres et est interprétée comme une soustraction par `FakeLLM`.
 * **Précision flottante IEEE 754.** `calculator` utilise les flottants natifs (`0.1 + 0.2` → `0.30000000000000004`) ; pour un usage financier, utiliser `decimal.Decimal`.
-* **Évolutions naturelles.** Brancher un adaptateur LLM local (ex. Ollama via `urllib.request`) conforme au protocole `LLM`, et enrichir la recherche documentaire par embeddings locaux.
