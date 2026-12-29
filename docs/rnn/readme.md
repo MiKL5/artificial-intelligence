@@ -1,4 +1,4 @@
-# **Réseaux de Neurones Récurrents**<a href="../"><img src="../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Réseaux de Neurones Récurrents**<a href="../"><img src="../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 Est un réseau de neurones artificiels (ANN).
 ## **Les limitations des RNN**
 * Dépendance séquentielle  

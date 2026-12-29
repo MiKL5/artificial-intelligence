@@ -1,4 +1,4 @@
-# **Les types d'apprentissage**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Les types d'apprentissage**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## <span style="text-decoration:underline; color:#fff999">Il y a trois types principaux d'apprentissage.</span>
 ### Apprentissage supervisé :
 Les machines sont entraînées sur des données qui sont déjà étiquetées. Par exemple, une machine peut être entraînée à reconnaître des visages en lui montrant des images de visages étiquetés comme "homme" ou "femme".  

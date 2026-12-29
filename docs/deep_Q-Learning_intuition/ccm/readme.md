@@ -1,4 +1,4 @@
-# **Deep Q-Learning**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Deep Q-Learning**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## **Comment ça marche ?**
 Le deep-Learning demande à l’agent de se mettre dans chaque état pour connaître leur valeur et c’est inadapté quand il y a beaucoup de paramètres à considérer.  
 

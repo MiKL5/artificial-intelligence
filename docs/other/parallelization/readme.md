@@ -1,4 +1,4 @@
-# **La parallélisation**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **La parallélisation**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 La parallélisation en réseaux de neurones est une technique visant à _exploiter le parallélisme inhérent aux réseaux de neurones profonds_ pour en _accélérer l'entraînement_ et _l'inférence_. Cela se fait en distribuant les calculs sur plusieurs processeurs ou machines, ce qui permet de _traiter simultanément différentes parties du réseau_.
 ## **Les types de parallélisation en réseaux de neurones**  
 1. La parallélisation des données  

@@ -1,4 +1,4 @@
-# **Qu’est-ce qu’un token ?**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="Les intelligences artificielles" align="right" height="64px"></a>
+# **Qu’est-ce qu’un token ?**<a href="../../"><img src="../../../assets/images/icon.webp" alt="Les intelligences artificielles" align="right" height="64px"></a>
 Un jeton est une unité unique de données représentant un élément particulier d’info.  
 Cet élément est fondamental pour que l’IA comprenne un texteou d’autres données séquencielles.
 

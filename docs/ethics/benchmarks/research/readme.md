@@ -1,4 +1,4 @@
-# Comment les chercheurs améliorent-ils la compréhension des modèles ? <a href="https://github.com/MiKL5/"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# Comment les chercheurs améliorent-ils la compréhension des modèles ? <a href="https://github.com/MiKL5/"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 
 Face à la croissance des architectures de type *boîte noire*, la communauté scientifique a structuré une discipline entière — l'**interprétabilité** — articulée autour de deux axes complémentaires : comprendre *ce que* le modèle calcule, et expliquer *pourquoi* il produit une sortie particulière.
 ---

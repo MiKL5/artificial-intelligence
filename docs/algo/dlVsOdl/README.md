@@ -1,4 +1,4 @@
-# Apprentissage de Dictionnaire vs Apprentissage de Dictionnaire en Ligne<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# Apprentissage de Dictionnaire vs Apprentissage de Dictionnaire en Ligne<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 
 ## Sommaire
 

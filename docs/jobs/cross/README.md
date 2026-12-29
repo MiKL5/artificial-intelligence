@@ -1,4 +1,4 @@
-# Les métiers transerses<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# Les métiers transerses<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 
 Ces métiers sont le "tissu conjonctif". Ils assurent que la Data et l'IA sont utilisées légalement, éthiquement et qu'elles apportent de la valeur business.  
 La puissance de calcul sans contrôle est un danger.

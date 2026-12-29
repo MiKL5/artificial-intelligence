@@ -13,8 +13,8 @@ Titre | Description | Stack
 ## **Travaux pratiques**
 Titre | Description | Stack
 ---|---|---
-[Véhicule autonome](labs/self_driving_car/) | Agent Deep Q-Learning avec Experience Replay, réseau cible et simulation Kivy | Python 3.13, PyTorch, Kivy, NumPy, Matplotlib²
-[ALMA](labs/alma/) | **A**gent **L**ocal **M**inimaliste et **A**uditable : boucle d'appel d'outils observable (`--trace`), calculatrice AST sécurisée et mini-RAG | Python 3.13 (stdlib)
+[Véhicule autonome](labs/self_driving_car) | Agent Deep Q-Learning avec Experience Replay, réseau cible et simulation Kivy | Python 3.13, PyTorch, Kivy, NumPy, Matplotlib²
+[ALMA](labs/alma) | **A**gent **L**ocal **M**inimaliste et **A**uditable : boucle d'appel d'outils observable (`--trace`), calculatrice AST sécurisée et mini-RAG | Python 3.13 (stdlib)
 
 </div><br><details><summary><b>📖 Cadre conceptuel : qu'est-ce que l'IA ?</b></summary><br>
 
@@ -35,4 +35,4 @@ _Un système d'IA s'évalue sur ses **performances, sa fiabilité et sa conformi
 <br><a href="docs"><img src="assets/images/banner.webp" alt="L'intelligence artificielle" width="60%"></a>
 
 ## 🔗 Sujets connexes
-[Data engineering](https://github.com/MiKL5/data-engineering) &nbsp; · &nbsp; [Machine Learning](https://github.com/MiKL5/machine-learning-projects/) &nbsp; · &nbsp; [Data Science](https://github.com/MiKL5/DS)
+[Data engineering](https://github.com/MiKL5/data-engineering) &nbsp; · &nbsp; [Machine Learning](https://github.com/MiKL5/machine-learning-projects/) &nbsp; · &nbsp; [Data Science](https://github.com/MiKL5/DS) &nbsp; · &nbsp; [NLP](https://github.com/MiKL5/NLP)

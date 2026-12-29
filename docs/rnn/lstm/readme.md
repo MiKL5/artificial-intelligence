@@ -1,4 +1,4 @@
-# **Les LSTM**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Les LSTM**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 L'architecture **LSTM** (*Long Short-Term Memory*), introduite par **Hochreiter et Schmidhuber** en 1997, constitue une réponse ingénieuse aux limitations structurelles des Réseaux de Neurones Récurrents (RNN) standards. Conçus pour modéliser des dépendances temporelles à long terme, les LSTM ont dominé le traitement du langage naturel (NLP) et l'analyse de séries temporelles pendant deux décennies, avant l'avènement des mécanismes d'attention (Transformers). Ce cours dissèque leur anatomie interne, notamment le mécanisme de "portage" (*gating*), qui leur permet de s'affranchir du fléau de l'évanouissement du gradient.
 ---
 

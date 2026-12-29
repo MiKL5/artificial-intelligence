@@ -1,4 +1,4 @@
-# **L’état semi-stateful**<a href="../"><img src="../../../assets/images/atomicAi.png" alt="Éthique de l'intelligence artificielle" align="right" height="64px"></a>
+# **L’état semi-stateful**<a href="../"><img src="../../../assets/images/icon.webp" alt="Éthique de l'intelligence artificielle" align="right" height="64px"></a>
 Ce terme n’est pas standardisé ni défini dans la littérature technique, contrairemnt à [“stateful”](../stateful) (avec état) et [“stateless”](../stateless) (sans état).  
 Il est nonobsant parfois usité celon le contexte pour définir certaines applications ou composant conservant partiellement l’état (e.g. c’est une prétention de ChatGPT).
 

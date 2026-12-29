@@ -1,4 +1,4 @@
-# **Algèbre Linéaire Avancée : Théorie Spectrale et Morphismes**<a href="../../../"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Algèbre Linéaire Avancée : Théorie Spectrale et Morphismes**<a href="../../../"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## I. Ontologie de la Transformation
 En analyse de données, une matrice $A \in \mathcal{M}_n(\mathbb{K})$ ne doit pas être perçue comme un simple tableau de nombres, mais comme un **opérateur linéaire** transformant l'espace vectoriel.
 

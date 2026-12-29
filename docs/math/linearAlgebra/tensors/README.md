@@ -1,4 +1,4 @@
-# Tenseurs et Algèbre Multilinéaire<a href="../../../"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# Tenseurs et Algèbre Multilinéaire<a href="../../../"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## I. Ontologie et Hiérarchie des Tenseurs 📊
 L'**ordre** (ou rang) d'un tenseur correspond au nombre de ses dimensions (axes).
 

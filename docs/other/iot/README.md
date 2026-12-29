@@ -1,4 +1,4 @@
-# **L'Internet des objets**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **L'Internet des objets**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 L'Internet des Objets (IoT) n'est pas une simple collection de périphériques connectés, mais un système cyber-physique complexe permettant l'interfaçage du monde numérique et du monde tangible.  
 L'Intelligence Artificielle (IA) agit comme le catalyseur cognitif nécessaire pour transformer le *Big Data* généré par l'IoT en valeur décisionnelle (*Smart Data*), notamment à travers le concept de Jumeaux Numériques (*Digital Twins*).
 ---

@@ -1,4 +1,4 @@
-# Algèbre Linéaire : Vecteurs, Matrices et Fondements Opérationnels<a href="../../../"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# Algèbre Linéaire : Vecteurs, Matrices et Fondements Opérationnels<a href="../../../"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## 1. Introduction au Formalisme
 L'algèbre linéaire constitue la pierre angulaire de l'édifice mathématique contemporain, agissant comme le substrat essentiel de la physique théorique, des neurosciences computationnelles et de l'intelligence artificielle.
 ## 2. Les Vecteurs : Éléments de l'Espace Vectoriel

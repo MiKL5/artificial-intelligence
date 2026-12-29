@@ -1,4 +1,4 @@
-# Algèbre Linéaire : Décomposition en Valeurs Singulières (SVD)<a href="../../../"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# Algèbre Linéaire : Décomposition en Valeurs Singulières (SVD)<a href="../../../"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 En tant que Data Scientist, la SVD est notre outil le plus versatile pour l'analyse des structures latentes. Contrairement à la diagonalisation classique qui exige une matrice carrée (et souvent symétrique), la SVD s'applique à **toute** matrice $A \in \mathcal{M}_{m,n}(\mathbb{R})$, qu'elle soit rectangulaire ou singulière.
 ## I. Le Théorème Fondamental
 Toute matrice $A$ peut être factorisée sous la forme :

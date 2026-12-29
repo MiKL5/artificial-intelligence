@@ -1,4 +1,4 @@
-# **L'Apprentissage Automatique**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **L'Apprentissage Automatique**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## **Fondements Théoriques ➜ L'Approche Statistique**
 Contrairement à la programmation déterministe, où les règles sont explicitement codées ($Si... Alors...$), le Machine Learning induit des règles à partir de l'observation empirique. Selon **Tom Mitchell (1997)** ➜
 > "On dit qu'un programme apprend de l'expérience `E` par rapport à une classe de tâches `T` et une mesure de performance `P`, si sa performance sur `T`, mesurée par `P`, s'améliore avec l'expérience `E`."

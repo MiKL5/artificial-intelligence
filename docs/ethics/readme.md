@@ -1,4 +1,4 @@
-# **⚖️ Éthique**<a href="../"><img src="../../assets/images/atomicAi.png" alt="Éthique de l'intelligence artificielle" align="right" height="64px"></a>
+# **⚖️ Éthique**<a href="../"><img src="../../assets/images/icon.webp" alt="Éthique de l'intelligence artificielle" align="right" height="64px"></a>
 [Les craintes](basics/fears)  
 [La gestion des risques](basics/riskManagement)  
 [Ethic by design](ethics/ethicByDesign)  

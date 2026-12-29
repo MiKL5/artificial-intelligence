@@ -1,4 +1,4 @@
-# Introduction à la Représentation Parcimonieuse et aux Dictionnaires<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# Introduction à la Représentation Parcimonieuse et aux Dictionnaires<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 
 <!-- > Les fondations conceptuelles et mathématiques pour aborder sereinement l'apprentissage de dictionnaire. -->
 > Ce document constitue le **préalable naturel** au [comparatif](../dlVsOdl).

@@ -1,4 +1,4 @@
-# **Le Data Mining**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Le Data Mining**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 
 Le **Data Mining** (_Exploration de Données_) ne se résume pas à l'extraction massive d'informations. C'est une discipline heuristique située au carrefour de la statistique, de l'intelligence artificielle et de la gestion de bases de données. Son objectif est l'exhumation de **connaissances** (patterns, corrélations, anomalies) _non-triviales_, _implicites_, _inédites_ et _potentiellement utiles_ à partir de grands ensembles de données. Ce processus est souvent enchâssé dans le cadre plus large du **KDD** (*Knowledge Discovery in Databases*).
 ---

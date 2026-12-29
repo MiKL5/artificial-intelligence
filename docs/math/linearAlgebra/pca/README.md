@@ -1,4 +1,4 @@
-# Analyse en Composantes Principales (ACP)<a href="../../../"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# Analyse en Composantes Principales (ACP)<a href="../../../"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 L'ACP est une méthode d'**ordonnancement de la variance** qui permet de réduire la dimensionnalité d'un jeu de données en projetant les observations sur de nouveaux axes orthogonaux, appelés composantes principales.
 ### Le Mécanisme de Projection 📐
 Mathématiquement, l'objectif est de trouver un vecteur de projection $\mathbf{w}$ qui maximise la variance des données projetées. Cela revient à résoudre un problème de maximisation sous contrainte :

@@ -1,4 +1,4 @@
-# **Différence temporelle**<a href="../"><img src="../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Différence temporelle**<a href="../"><img src="../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 Le calcul de la valeur d'un état est plus compliqué dans le cas stochastique, car il faut connaître la valeur des cases adjacentes de lesquelles l'agent pourrait aller. Et pour connaître la valeur des cases adjacente, il faut connaître celle de la case originelle.  
 C'est pour ça que l'agent a besoin de la différence temporelle.  
 

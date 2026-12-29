@@ -1,4 +1,4 @@
-# **L'IAoT : La Convergence Synergique de l'Intelligence Artificielle et de l'Internet des Objets**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **L'IAoT : La Convergence Synergique de l'Intelligence Artificielle et de l'Internet des Objets**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## **De la Télémétrie à la Cognition Distribuée**
 L'Internet des Objets (IoT) est conçu comme un réseau de transducteurs (capteurs et actionneurs) dont la finalité était la collecte massive de données (*Big Data*) pour un traitement centralisé. L'IAoT représente une rupture épistémologique et technique : doter les nœuds périphériques de capacités d'inférence, transformant ainsi l'objet connecté en un agent autonome capable de décisions locales.
 

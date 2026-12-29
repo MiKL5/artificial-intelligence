@@ -1,4 +1,4 @@
-# **Les principaux types de prompts** <a href="../"><img src="../../../../assets/images/atomicAi.png" align="right" height="64px"></a></h1>
+# **Les principaux types de prompts** <a href="../"><img src="../../../../assets/images/icon.webp" align="right" height="64px"></a></h1>
 Un prompt est une consigne textuelle apportant du texte, une image, un vidéogramme, etc. Le prompt engineering est un ensemble de bonnes manières pour formuler un prompt permettant un résultat qualitatif.
 ## **La méthode ”`Entrée, sortie`”**
 Fomruler une requête simple et clair pour obenir une réponse, puis reformuler ou itérer une nouveelle consigne.

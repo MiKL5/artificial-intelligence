@@ -1,4 +1,4 @@
-# **Le multilinguisme en NLP**<a href="https://github.com/MiKL5/artificial-intelligence/docs"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Le multilinguisme en NLP**<a href="https://github.com/MiKL5/artificial-intelligence/docs"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 Un modèle de langue multilingue est un réseau de neurones dont les paramètres sont appris sur des textes de plusieurs langues mélangés dans un même entraînement. Il partage ses paramètres et son vocabulaire entre toutes les langues. Cela permet le transfert interlingue : on affine le modèle sur une langue riche en données (souvent l'anglais), puis on l'utilise sur une autre, sans annotation supplémentaire.
 -
 ## Pourquoi le multilinguisme compte

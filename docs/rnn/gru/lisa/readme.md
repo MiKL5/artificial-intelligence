@@ -1,4 +1,4 @@
-# **Cho et al. (2014) : L'École de Montréal et la Genèse du NMT**<a href="../"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Cho et al. (2014) : L'École de Montréal et la Genèse du NMT**<a href="../"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 Dans la littérature scientifique du Deep Learning, la citation **"Cho et al. (2014)"** est omniprésente. Elle fait référence à l'article séminal introduisant le **GRU** (*Gated Recurrent Unit*) et l'architecture **Encodeur-Décodeur**. Derrière cette nomenclature standardisée se cache une équipe de chercheurs du **LISA** (Laboratoire d'Informatique des Systèmes Adaptatifs), devenu aujourd'hui le **Mila** (Institut québécois d'intelligence artificielle). Ce module propose une exégèse biographique et historique de ce groupe qui a orchestré le changement de paradigme de la traduction statistique (SMT) vers la traduction neuronale (NMT).
 ---
 

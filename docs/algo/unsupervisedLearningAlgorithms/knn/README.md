@@ -1,4 +1,4 @@
-# **L'algorithme des KNN**<a href="../../../"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **L'algorithme des KNN**<a href="../../../"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 
 >>>>> *« Tell me who your neighbors are, and I'll tell you who you are. »*  
 >>>>> — Principe fondateur de l'apprentissage par analogie

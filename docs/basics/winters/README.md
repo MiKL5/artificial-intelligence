@@ -1,4 +1,4 @@
-# **Les hivers de l'IA**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Les hivers de l'IA**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## **Conceptualisation épistémologique**
 Un "hiver de l'IA" est une période cyclique de désillusion paradigmatique durant laquelle l'enthousiasme institutionnel et le financement alloué à la recherche en intelligence artificielle connaissent une régression drastique. Ce phénomène <!--sociologique -->et économique émerge systématiquement après des phases d'exubérance irrationnelle — communément désignées comme "étés de l'IA" — caractérisées par des promesses hyperboliques que l'infrastructure technologique et les fondements théoriques ne peuvent concrétiser.
 

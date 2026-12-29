@@ -1,4 +1,4 @@
-# **Le Quality monitoring (pilotage de la qualité)**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Le Quality monitoring (pilotage de la qualité)**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## **Qu’est-ce que le Quality Monitoring ?**
 Le **Quality Monitoring (QM)**, ou pilotage de la qualité, est le processus systématique de mesure, d'analyse et d'amélioration des interactions entre une organisation et ses utilisateurs (clients, usagers). Longtemps cantonné à une écoute humaine artisanale et stochastique, ce domaine vit une mutation paradigmatique grâce au **Speech Analytics** et au **NLP** (Natural Language Processing), passant d'une logique de *contrôle* à une logique d'*intelligence augmentée*.
 ## Définition et Évolution du Paradigme

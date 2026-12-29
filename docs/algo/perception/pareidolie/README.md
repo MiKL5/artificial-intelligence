@@ -1,4 +1,4 @@
-# **La paréidolie et l'IA**<a href="../../../"><img src="../../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **La paréidolie et l'IA**<a href="../../../"><img src="../../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 <h3 align="center">Voir des visages là où il n'y en a pas : les IA le font aussi ?</h3><h3>
 
 > **TL;DR.** Oui, les IA sont sujettes à la pareïdolie, mais de façon _fonctionnelle_ et _non phénoménale_. Elles classent « visage » des stimuli qui n'en contiennent pas, sans qu'on puisse démontrer la moindre expérience subjective.<hr>

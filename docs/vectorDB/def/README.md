@@ -1,4 +1,4 @@
-# **Qu'est-ce qu'une base de données vectorielle**<a href="https://github.com/MiKL5/artificial-intelligence"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Qu'est-ce qu'une base de données vectorielle**<a href="https://github.com/MiKL5/artificial-intelligence"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 Une base de données vectorielle **stocke, gère et indexe des données vectorielles de haute dimension**. Chaque point de données est un tableau de nombres (un *vecteur*). On peut comparer ces vecteurs et les regrouper selon leur **similarité**. Cette conception permet des requêtes à faible latence, d'où son intérêt pour les applications d'IA.<br><br>
 Selon une étude de 2025 citée par IBM, l'adoption de ces bases a augmenté de **377 % en un an**. C'est la croissance la plus rapide enregistrée pour une technologie liée aux LLM.
 ---

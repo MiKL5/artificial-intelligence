@@ -1,4 +1,4 @@
-# **Processus décisionnels Markoviens (MDP)**<a href="../"><img src="../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Processus décisionnels Markoviens (MDP)**<a href="../"><img src="../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## **Processus déterministe**
 Principe qui donne 100 % de probabilité que l’agent aille vers le haut.
 ```

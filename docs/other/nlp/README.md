@@ -1,4 +1,4 @@
-# **Le Traitement Automatique du Langage Naturel**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Le Traitement Automatique du Langage Naturel**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ## **Introduction ➜ L'Ambiguïté Fondamentale**
 Le langage humain se distingue des langages formels par son ambigüité intrinsèque, sa polysémie et sa dépendance contextuelle. Le NLP vise à modéliser cette complexité pour permettre à une machine d'analyser, de comprendre et de générer du texte.
 

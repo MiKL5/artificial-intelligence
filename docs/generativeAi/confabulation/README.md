@@ -1,4 +1,4 @@
-# **La Confabulation des LLM**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **La Confabulation des LLM**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 La **confabulation** est le phénomène par lequel un modèle de langage (LLM) génère des assertions factuellement erronées ou non fondées sur le contexte fourni, tout en maintenant une cohérence syntaxique et une assurance apparente. Contrairement au terme anthropomorphique "hallucination" (qui implique une fausse perception sensorielle), la confabulation désigne, en sciences cognitives et ici en IA, le comblement de lacunes mémorielles par des fabrications plausibles. Ce document analyse l'étiologie de ces dérives, leur taxonomie et les stratégies d'ancrage (*grounding*) pour les mitiger.
 ---
 ## **Ontologie de la Dérive Factuelle**

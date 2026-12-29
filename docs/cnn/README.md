@@ -1,4 +1,4 @@
-# **Réseau de neurones à convolution**<a href="../"><img src="../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Réseau de neurones à convolution**<a href="../"><img src="../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 Les **réseaux de neurones à convolution** (*Convolutional Neural Networks*) constituent une classe de modèles de *deep learning* bio-inspirés, optimisés pour le traitement de données présentant une topologie en grille, telles que les images (2D) ou les signaux temporels (1D).
 ---
 ## Fondements Théoriques

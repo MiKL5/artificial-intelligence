@@ -1,4 +1,4 @@
-# **Experience replay**<a href="../../"><img src="../../../assets/images/atomicAi.png" alt="L'intelligence artificielle" align="right" height="64px"></a>
+# **Experience replay**<a href="../../"><img src="../../../assets/images/icon.webp" alt="L'intelligence artificielle" align="right" height="64px"></a>
 ### **Résumé du Deep Q-learning**
 En Deep Q-learning, la partie _learning_ est vraiment séparée de la partie _acting_.  
 La partie _learning_ fait une prédiction, la compare avec la dernière fois qu’elle a vue cette situation.  
